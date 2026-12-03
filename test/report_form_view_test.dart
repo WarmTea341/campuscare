@@ -37,7 +37,7 @@ class _FakeStore implements PhotoStore {
 ReportFormController _registerController({ReportModel? initialReport}) {
   final api = ReportApiService(
     client: MockClient((req) async {
-      final path = req.url.path;
+      final path = req.url.path;  
       if (path.endsWith('/buildings')) {
         return http.Response(
           jsonEncode([
