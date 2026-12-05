@@ -121,7 +121,7 @@ docs/                          # Kontrak antarmuka controller (controller_contra
 
 | Report Detail (Student) | Report Timeline | Admin Dashboard |
 | :---: | :---: | :---: |
-| ![Report Detail](assets/screenshots/report_detail.jpeg) | ![Timeline](assets/screenshots/timeline.jpeg) | ![Admin Home](assets/screenshots/admin_home.jpeg) |
+| ![Report Detail](assets/screenshots/report_detail2.jpeg) | ![Timeline](assets/screenshots/timeline2.jpeg) | ![Admin Home](assets/screenshots/admin_home.jpeg) |
 | *Detail Laporan & Foto* | *Status Timeline & Admin Notes* | *Dasbor Utama Admin* |
 
 | Admin Triage (Top) | Admin Triage (Bottom) |
