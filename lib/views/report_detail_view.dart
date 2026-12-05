@@ -740,7 +740,7 @@ class _ReportDetailViewState extends State<ReportDetailView> {
                                         height: 200,
                                         width: double.infinity,
                                         fit: BoxFit.cover,
-                                        errorBuilder: (_, __, ___) =>
+                                        errorBuilder: (_, _, _) =>
                                             const _PhotoUnavailableBox(),
                                       ),
                                     ),
