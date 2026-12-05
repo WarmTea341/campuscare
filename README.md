@@ -113,7 +113,6 @@ docs/                          # Kontrak antarmuka controller (controller_contra
 
 ## 4. Dokumentasi / Screenshot Aplikasi
 
-> Simpan file screenshot aplikasi di folder `assets/screenshots/` sesuai nama file di bawah ini agar tampil otomatis di GitHub:
 
 | Login | New Report | Edit Report |
 | :---: | :---: | :---: |
