@@ -10,14 +10,18 @@ class SplashView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final auth = Get.isRegistered<AuthController>() ? Get.find<AuthController>() : null;
+    final auth = Get.isRegistered<AuthController>()
+        ? Get.find<AuthController>()
+        : null;
     return Scaffold(
       body: SafeArea(
         child: Center(
           child: auth == null
               ? const _Branding(busy: true)
               : Obx(() {
-                  final failed = !auth.isRestoring.value && auth.errorMessage.value.isNotEmpty;
+                  final failed =
+                      !auth.isRestoring.value &&
+                      auth.errorMessage.value.isNotEmpty;
                   return _Branding(
                     busy: !failed,
                     message: failed ? auth.errorMessage.value : null,
@@ -51,9 +55,16 @@ class _Branding extends StatelessWidget {
           const SizedBox(height: 32),
           if (busy) const CircularProgressIndicator(),
           if (message != null) ...[
-            Text(message!, textAlign: TextAlign.center, style: TextStyle(color: scheme.error)),
+            Text(
+              message!,
+              textAlign: TextAlign.center,
+              style: TextStyle(color: scheme.error),
+            ),
             const SizedBox(height: 16),
-            FilledButton.tonal(onPressed: onRetry, child: const Text('Try again')),
+            FilledButton.tonal(
+              onPressed: onRetry,
+              child: const Text('Try again'),
+            ),
           ],
         ],
       ),
