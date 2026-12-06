@@ -36,7 +36,7 @@
 - **Read:** Menampilkan daftar laporan dengan paginasi dan filter status (`All`, `Pending`, `Verified`, `In Progress`, `Resolved`), daftar gedung dan ruangan, detail lengkap laporan, *signed URL* foto privat, serta riwayat status (`report_status_history`).
 - **Update:**
   - **Sisi Mahasiswa:** Mengubah isi laporan, mengganti foto, atau menghapus foto lama khusus selama status laporan masih `Pending`.
-  - **Sisi Admin:** Melakukan *triage* dengan memajukan status laporan (`Pending` -> `Verified` -> `In Progress` -> `Resolved`), menetapkan tingkat prioritas (`Low`, `Medium`, `High`), dan menambahkan catatan admin (`admin_notes`).
+  - **Sisi Admin:** Melakukan *triage* dengan memajukan status laporan (`Pending` -> `Verified` -> `In Progress` -> `Resolved`), menetapkan tingkat prioritas (`Low`, `Medium`, `High`,  `Critical`), dan menambahkan catatan admin (`admin_notes`).
 - **Delete:** Mahasiswa dapat menghapus laporan miliknya selama status masih `Pending`, termasuk menghapus file bukti foto terkait dari Supabase Storage.
 
 ### C. Fitur Tambahan
