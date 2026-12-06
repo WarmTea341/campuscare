@@ -17,7 +17,7 @@
 | No | Nama Lengkap | NIM | Role & Kontribusi |
 | :--- | :--- | :--- | :--- |
 | 1 | Sholeh Afandi Al Hakim | 240605110162 | **Backend, Architecture & Core UI:** Desain skema database & RLS Supabase, layanan REST API & Storage (`services/`), model & DTO (`models/`, `dtos/`), GetX controllers & routing (`controllers/`, `routes/`), `SplashView`, `LoginView`, `StudentHomeView`, `ReportFormView`, serta 106 unit & widget tests. |
-| 2 | Ahmad Zaky Ilyas Fanani | 240605110187 | **Frontend UI & Shared Components:** Implementasi `AdminHomeView`, `ReportDetailView` (termasuk `StatusTimeline` & panel triage admin), `MyReportsView`, palet tema (`AppColors`), serta komponen bersama (`ReportCard`, `StatusBadge`). |
+| 2 | Ahmad Zakky Ilyas Fanani | 240605110187 | **Frontend UI & Shared Components:** Implementasi `AdminHomeView`, `ReportDetailView` (termasuk `StatusTimeline` & panel triage admin), `MyReportsView`, palet tema (`AppColors`), serta komponen bersama (`ReportCard`, `StatusBadge`). |
 
 ---
 
