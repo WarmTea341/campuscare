@@ -185,7 +185,7 @@ class _SplashCanvasState extends State<_SplashCanvas>
                               borderRadius: BorderRadius.circular(29.5),
                             ),
                             child: Image.asset(
-                              'assets/images/uin_logo.png',
+                              'assets/images/uin_logo.jpg',
                               fit: BoxFit.contain,
                               errorBuilder: (_, _, _) => const Icon(
                                 Icons.apartment_rounded,
